@@ -1,0 +1,44 @@
+# ---------- R ----------
+.Rhistory
+.RData
+.RDataTmp
+.Rproj.user/
+
+# ---------- Data ----------
+*.csv
+*.xlsx
+*.xls
+*.sav
+*.rds
+*.RDS
+
+# ---------- Images ----------
+*.png
+*.jpg
+*.jpeg
+*.tiff
+*.bmp
+
+# ---------- Documents ----------
+*.pdf
+*.docx
+*.pptx
+
+# ---------- Outputs ----------
+outputs/
+figures/
+reports/
+logs/
+
+# ---------- Quarto ----------
+.quarto/
+
+# ---------- Notebook ----------
+.ipynb_checkpoints/
+
+# ---------- HTML ----------
+*.html
+
+# ---------- Temporary ----------
+*.tmp
+*.bak

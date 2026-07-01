@@ -1,0 +1,10 @@
+---
+title: "Joint Model Report"
+format: html
+---
+
+# 테스트
+
+```{r}
+1 + 1
+```
